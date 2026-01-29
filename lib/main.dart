@@ -1,4 +1,5 @@
-import 'package:coffe_app/screens/splash_screen.dart';
+import 'package:coffe_app/contants.dart';
+import 'package:coffe_app/screens/onboarging_screen.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -14,7 +15,8 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Flutter Demo',
-      home: SplashScreen(),
+      home: OnboargingScreen(),
+      theme: ThemeData(fontFamily: kFontFamily),
     );
   }
 }
